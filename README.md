@@ -1,6 +1,9 @@
 # Communifi
 
-Civic issue reporting for townships: residents report potholes, broken streetlights, trash and more with a photo and a map pin; AI triages each report; admins get a dashboard and forecasts.
+Civic issue reporting for townships: residents report potholes, broken streetlights, trash and more with a photo and a map pin; AI triages each report; admins get a dashboard and forecasts. 
+
+### App Demo: 
+https://www.youtube.com/watch?v=Yc5UjqhazLI
 
 ```
 React Native app (app/)          native Google sign-in + WebView
